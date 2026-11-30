@@ -40,7 +40,7 @@ Oxylabs' proxies are designed for easy integration with various third-party soft
 - Exceptional speeds with avg. 99.9% uptime
 
 
-[![UPD proxies](https://github.com/oxylabs/udp-proxies/assets/103110131/86925a85-0125-4f13-9967-2aeb3d1b689c)](https://dashboard.oxylabs.io/en/registration?webtrackingid=602b48a2-fdf1-4169-bd78-e5a58883a290&productToBuy=DCP)
+[![UPD proxies](https://github.com/oxylabs/udp-proxies/assets/103110131/86925a85-0125-4f13-9967-2aeb3d1b689c)](https://dashboard.oxylabs.io/en/registration?productToBuy=DCP&utm_source=github&utm_medium=referral&utm_content=udp-proxies&utm_campaign=banner&groupid=877)
 
 
 # How businesses use Oxylabs proxies
